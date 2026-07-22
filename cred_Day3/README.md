@@ -1,14 +1,12 @@
-# 👋 Hi, I'm Peddada Keerthipriya
+# AI & Automation Internship – Day 3
 
-# AI Automation Internship – Day 3
-
-## 📌 Task
+## Task
 
 Developed a Python script to clean and summarize a public CSV dataset by detecting and removing null values and duplicate records. Generated before/after data snapshots, summary statistics, and a cleaned dataset. As part of the stretch goal, created a second dataset, merged both datasets into a normalized report, and calculated a simple Data Quality Score.
 
 ---
 
-## 🚀 Features
+## Features
 
 - Loaded a public CSV dataset (Iris Dataset)
 - Displayed dataset overview
@@ -25,7 +23,7 @@ Developed a Python script to clean and summarize a public CSV dataset by detecti
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Python
 - Pandas
@@ -35,7 +33,7 @@ Developed a Python script to clean and summarize a public CSV dataset by detecti
 
 ---
 
-## 📂 Repository Files
+## Repository Files
 
 - `main.py`
 - `Iris.csv`
@@ -48,7 +46,7 @@ Developed a Python script to clean and summarize a public CSV dataset by detecti
 
 ---
 
-## 📄 Report
+## Report
 
 Day 3 Report:  
 **<Paste your Google Docs public link here>**
@@ -58,11 +56,11 @@ Day 3 Report:
 ## 🔗 GitHub Repository
 
 Repository:  
-**https://github.com/Keerthipriya27/cred_Day3**
+**https://github.com/Keerthipriya27/CRED_INTERN**
 
 ---
 
-## ✨ Additional Enhancements
+## Additional Enhancements
 
 - Displayed dataset information using `info()`
 - Generated summary statistics using `describe()`
@@ -72,6 +70,6 @@ Repository:
 
 ---
 
-## ✅ Outcome
+## Outcome
 
 Successfully cleaned the dataset, generated summary statistics, removed duplicate records, exported the cleaned dataset, merged data from two different datasets into a normalized report, and calculated a simple Data Quality Score.
