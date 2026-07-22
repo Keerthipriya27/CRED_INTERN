@@ -1,6 +1,6 @@
 # AI Automation Internship – Day 1
 
-## Task
+## Task given
 
 Completed the onboarding session, introduced myself to the team, understood the internship roadmap, and set up the required development environment for the AI & Automation role.
 
