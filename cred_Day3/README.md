@@ -1,6 +1,6 @@
 # AI & Automation Internship – Day 3
 
-## Task
+## Task given
 
 Developed a Python script to clean and summarize a public CSV dataset by detecting and removing null values and duplicate records. Generated before/after data snapshots, summary statistics, and a cleaned dataset. As part of the stretch goal, created a second dataset, merged both datasets into a normalized report, and calculated a simple Data Quality Score.
 
