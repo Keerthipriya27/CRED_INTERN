@@ -1,0 +1,9 @@
+Invoice Number: INV-1001
+
+Customer: ABC Pvt Ltd
+
+Amount: ₹25,000
+
+GST: ₹4,500
+
+Total: ₹29,500
