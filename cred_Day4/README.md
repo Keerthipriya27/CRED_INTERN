@@ -22,7 +22,6 @@ Develop an automation script that reads multiple text files from a folder, class
 ---
 
 ## Project Structure
-
 ```
 cred_Day4/
 │
